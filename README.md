@@ -16,8 +16,8 @@ Next.js 14, React 18, TypeScript, Tailwind CSS, Wolfram Alpha
 ## Getting started
 
 ```bash
-git clone https://github.com/kunal-shetty/AI-Calculator.git
-cd AI-Calculator
+git clone https://github.com/kunal-shetty/ai-calculator.git
+cd ai-calculator
 pnpm install
 ```
 
