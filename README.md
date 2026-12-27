@@ -1,30 +1,50 @@
-# Next.js calculator app
+# AI Math Calculator
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+A maths solver that accepts typed problems, voice or a visual equation builder, and shows the solution steps.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/mihirshetty01-8791s-projects/v0-next-js-calculator-app)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/usAnoPaXojg)
+## Features
 
-## Overview
+- Text, voice and equation-builder input
+- Solves with Wolfram Alpha when a key is set
+- History and quick stats
+- Colour themes with light and dark modes
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+## Built with
 
-## Deployment
+Next.js 14, React 18, TypeScript, Tailwind CSS, Wolfram Alpha
 
-Your project is live at:
+## Getting started
 
-**[https://vercel.com/mihirshetty01-8791s-projects/v0-next-js-calculator-app](https://vercel.com/mihirshetty01-8791s-projects/v0-next-js-calculator-app)**
+```bash
+git clone https://github.com/kunal-shetty/AI-Calculator.git
+cd AI-Calculator
+pnpm install
+```
 
-## Build your app
+Create `.env.local` with the variables below. Then start the app:
 
-Continue building your app on:
+```bash
+pnpm dev
+```
 
-**[https://v0.dev/chat/projects/usAnoPaXojg](https://v0.dev/chat/projects/usAnoPaXojg)**
+Open [http://localhost:3000](http://localhost:3000).
 
-## How It Works
+### Environment variables
 
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+| Variable | Purpose |
+| --- | --- |
+| `WOLFRAM_ALPHA_API_KEY` | Wolfram Alpha app ID (optional) |
+
+## Project structure
+
+| Path | Contents |
+| --- | --- |
+| `app/api/solve` | Solver route |
+| `app/api/wolfram` | Wolfram Alpha route |
+| `components/equation-builder.tsx` | Equation builder |
+| `components/voice-input.tsx` | Voice input |
+
+## Current limits
+
+- Image upload is a placeholder: it returns a sample problem instead of reading the picture.
+- Without a Wolfram Alpha key, only basic built-in solutions are available.
